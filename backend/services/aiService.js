@@ -1,4 +1,5 @@
 // services/aiService.js
+const crypto = require('node:crypto');
 const OpenAI = require('openai');
 const dotenv = require('dotenv');
 const { getCachedValue, setCachedValue } = require('./cacheService');
@@ -121,9 +122,7 @@ async function summarizeAnalyses(analyses, query) {
  * @returns {Promise<string>} - The AI-generated analysis result
  */
 const analyzeDocument = async (fileBuffer, fileType, query) => {
-    const cacheKey = `analysis:${Buffer.from(fileBuffer)
-        .toString('base64')
-        .slice(0, 20)}:${query}`;
+    const cacheKey = `analysis:${crypto.createHash('sha256').update(fileBuffer).digest('hex')}:${query}`;
 
     try {
         // Check cache first
