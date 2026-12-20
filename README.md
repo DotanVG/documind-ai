@@ -1,5 +1,11 @@
 # 🧠 DocuMind AI
 
+<!-- deployment-links:begin -->
+[![Open Production](https://img.shields.io/badge/Production-111827?style=for-the-badge&logo=netlify)](https://documind-ai-dotanv.netlify.app/)
+
+No dedicated staging URL is currently documented.
+<!-- deployment-links:end -->
+
 [![Netlify Status](https://api.netlify.com/api/v1/badges/22cf3d45-e4d4-4a1d-aa7e-0a185dd74d5a/deploy-status)](https://app.netlify.com/sites/documind-ai-dotanv/deploys)
 
 ## 🌟 Overview
